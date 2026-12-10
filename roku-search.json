@@ -1,0 +1,45 @@
+{
+  "version": "1",
+  "defaultLanguage": "pt",
+  "defaultAvailabilityCountries": ["br"],
+  "assets": [
+    {
+      "id": "lion-saraiva-demo-v1",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "Lion Saraiva: vídeo de demonstração"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Vídeo de 12 segundos para testar a imagem e o som no Lion Saraiva para Roku."
+        }
+      ],
+      "releaseDate": "2026-12-10",
+      "genres": ["technology"],
+      "advisoryRatings": [
+        {
+          "source": "CLASSIND",
+          "value": "L"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://francilio-01.github.io/lion-saraiva/demo-poster.jpg"
+        }
+      ],
+      "durationInSeconds": 12,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "lion-saraiva-demo-v1"
+          }
+        ]
+      }
+    }
+  ]
+}
